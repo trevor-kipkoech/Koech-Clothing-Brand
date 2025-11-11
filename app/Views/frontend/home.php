@@ -175,10 +175,10 @@
   <!-- Sidebar -->
   <div class="sidebar">
     <h4 class="shared-heading">Categories</h4>
-    <a href="#"><i class="fas fa-mars"></i> Men</a>
-    <a href="#"><i class="fas fa-venus"></i> Women</a>
-    <a href="#"><i class="fas fa-child"></i> Kids</a>
-    <a href="#"><i class="fas fa-tags"></i> Offers</a>
+    <a href="men/men"><i class="fas fa-mars"></i> Men</a>
+    <a href="women/women"><i class="fas fa-venus"></i> Women</a>
+    <a href="kids/kids"><i class="fas fa-child"></i> Kids</a>
+    <a href="offers/offers"><i class="fas fa-tags"></i> Offers</a>
   </div>
 
   <!-- Main Content -->
