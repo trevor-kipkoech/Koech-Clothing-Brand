@@ -1,31 +1,34 @@
-# 🎨 Color Picker App — React
+👕 KOECH
 
-A modern and interactive **Color Picker Application** built with **React** that allows users to select, preview, and copy colors in real time.  
-Perfect for designers, developers, and anyone who loves working with color.
+Welcome to KOECH — a modern clothing brand built on style, confidence, and authenticity.
+This repository contains the source code and assets for the KOECH brand website, designed to showcase collections and establish a strong digital identity.
 
-## ✨ Live Features
+🌟 About KOECH
 
-🎯 **Instant Color Selection**  
-Pick colors dynamically and see changes update in real time.
+KOECH is a fashion brand focused on clean designs, quality materials, and bold expression.
+The brand blends simplicity with modern streetwear aesthetics to create clothing that speaks individuality and culture.
 
-🖌️ **Live Color Preview**  
-Displays the selected color instantly with smooth UI feedback.
+🚀 Project Overview
 
-📋 **Copy-to-Clipboard Support**  
-Easily copy color values for use in designs or code.
+This project is a front-end website for the KOECH clothing brand.
+It is built to be responsive, visually appealing, and easy to scale for future features like e-commerce and user accounts.
 
-🎨 **Hex / RGB Display**  
-View color values in commonly used formats.
+Features
 
-⚡ **Fast & Lightweight**  
-Built with pure React — no heavy external libraries.
+Responsive and modern UI
 
-🧠 **React Hooks Powered**  
-Uses `useState` for state management and clean component logic.
+Brand-focused layout and visuals
 
-## 🧰 Tech Stack
+Product and collection showcase
 
-- **React**
-- **JavaScript (ES6+)**
-- **CSS3**
-- **HTML5**
+Mobile-first design
+
+Clean navigation structure
+
+🛠️ Technologies Used
+
+HTML5
+
+CSS3
+
+JavaScript
